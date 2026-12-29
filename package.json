@@ -1,0 +1,12 @@
+{
+  "name": "studyspark",
+  "version": "1.0.0",
+  "description": "Smart study planner for college students — spaced-repetition timetable, Pomodoro timer, tasks and streaks. Vanilla HTML/CSS/JS.",
+  "private": true,
+  "scripts": {
+    "test": "node tests/planner.test.js",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": ["study-planner", "spaced-repetition", "pomodoro", "college-project", "javascript"],
+  "license": "MIT"
+}
