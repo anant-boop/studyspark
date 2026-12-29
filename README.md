@@ -9,9 +9,7 @@ based on **spaced repetition** (learn today, revise after 1, 3, 7 and 14
 days), with harder subjects and nearer exams automatically getting more
 minutes.
 
-**Live demo:** enable GitHub Pages for this repository
-(Settings → Pages → Deploy from branch → `main` / root) and your demo will
-be live at `https://<your-username>.github.io/studyspark/`.
+**Live demo:** https://anant-boop.github.io/studyspark/
 
 ## ✨ Features
 
